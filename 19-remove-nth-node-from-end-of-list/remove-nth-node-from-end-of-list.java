@@ -30,9 +30,9 @@ class Solution {
             t=t.next;
         }
         
-        if(n>cnt){
+        /*if(n>cnt){
             return head;
-        }
+        }*/
         int ind=cnt-n;
         if(ind==0){
             return head.next;
