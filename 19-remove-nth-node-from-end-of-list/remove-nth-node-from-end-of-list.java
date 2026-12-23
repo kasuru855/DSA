@@ -20,9 +20,9 @@ class Solution {
                 return head;
             }
         }
-        if(n<=0){
+        /*if(n<=0){
             return head;
-        }
+        }*/
         int cnt=0;
         ListNode t=head;
         while(t!=null){
